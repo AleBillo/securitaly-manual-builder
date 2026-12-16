@@ -1,0 +1,25 @@
+#include <windows.h>
+1 ICON "../src/securitaly_manual_builder/resources/manual.ico"
+1 VERSIONINFO
+FILEVERSION 0,4,0,0
+PRODUCTVERSION 0,4,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "041004B0"
+  BEGIN
+   VALUE "CompanyName", "SECURITALY"
+   VALUE "FileDescription", "Securitaly Manual Builder"
+   VALUE "FileVersion", "0.4.0.0"
+   VALUE "OriginalFilename", "Securitaly Manual Builder.exe"
+   VALUE "ProductName", "Securitaly Manual Builder"
+   VALUE "ProductVersion", "0.4.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x410, 1200
+ END
+END

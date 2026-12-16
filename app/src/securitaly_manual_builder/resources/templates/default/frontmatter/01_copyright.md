@@ -1,0 +1,5 @@
+Questo manuale contiene informazioni sul funzionamento e la manutenzione dell'apparecchiatura SecurSCAN. I diritti d'autore su tutti i documenti, disegni, ecc. relativi all'apparecchiatura fornita da SecurSCAN appartengono ed è di proprietà di SecurSCAN. Il contenuto del presente documento non deve essere utilizzato o condiviso dal destinatario con terzi senza l'espressa autorizzazione scritta di SecurSCAN.
+
+Il contenuto di questo manuale deve essere letto nella sua interezza prima di iniziare il funzionamento e la manutenzione dell'apparecchiatura fornita. Se uno qualsiasi dei contenuti del manuale sembra poco chiaro o incompleto, contattare SecurSCAN prima di utilizzare detta apparecchiatura.
+
+È un prerequisito essenziale per un funzionamento e una manutenzione soddisfacenti, che il personale operativo e di manutenzione abbia piena familiarità con il design e che tale personale abbia ricevuto una formazione approfondita sul funzionamento e la manutenzione dell’apparecchiatura. È inoltre essenziale per il funzionamento sicuro dell’apparato che il personale abbia letto, compreso e seguito le istruzioni di sicurezza contenute nel manuale.

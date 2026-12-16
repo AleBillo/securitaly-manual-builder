@@ -1,0 +1,18 @@
+{
+  "brand": "SecurSCAN",
+  "blue": "#0F9ED5",
+  "dark": "#000000",
+  "light": "#EDF8FC",
+  "margin_mm": 12,
+  "top_mm": 12,
+  "bottom_mm": 10.5,
+  "body_font_pt": 10,
+  "body_leading_pt": 15,
+  "image_max_width_mm": 124,
+  "image_max_height_mm": 132,
+  "website": "www.securscan.eu",
+  "document_type": "Manuale utente e installazione",
+  "cover_subtitle": "MANUALE UTENTE",
+  "fixed_pages": "fixed_pages.pdf",
+  "gallery_max_height_mm": 55
+}
